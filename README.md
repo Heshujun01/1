@@ -80,7 +80,7 @@ jupyter notebook
 
 ## 4. Using Your Own Data
 
-1. Replace the example file paths in `Figure 3 - G6P4D11K(0903).ipynb` with your G6P4D11K `.abf` files.
+1. Replace the example file paths in `Figure 3 - G6P4D11K(0903).ipynb` with your G6P4D11K `.dat` files.
 2. The pipeline automatically handles multiple voltage conditions and groups events accordingly.
 3. The output `.npz` file can be used for further statistical analysis or comparison with other datasets (e.g., D10).
 
